@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eee;
+    text-align: center;
+}
+
+.feladat-doboz {
+    background: white;
+    width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+}
+
+table {
+    border-collapse: collapse;
+    margin: 10px auto;
+}
+
+td {
+    border: 1px solid #444;
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.min { background-color: green !important; color: white !important; font-weight: bold; }
+.max { background-color: red !important; color: white !important; font-weight: bold; }
+.paros { background-color: #90EE90; } 
+.prim { color: magenta; font-weight: bold; }
+.gyakori { background-color: blue !important; color: white !important; }
+.extra-table td, .extra-table th {
+    padding: 5px 15px;
+    width: auto;
+    border: 1px solid #aaa;
+}
+.extra-table th { background-color: #ddd; }
+footer {
+    margin-top: 15px;
+    font-style: italic;
+    color: #666;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
